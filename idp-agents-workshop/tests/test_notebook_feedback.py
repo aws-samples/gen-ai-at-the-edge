@@ -3,6 +3,7 @@
 import ast
 import asyncio
 import json
+import re
 import sys
 from decimal import Decimal
 from pathlib import Path
@@ -618,7 +619,8 @@ def test_domain_outcomes_and_callbacks_update_the_originating_cell(
         SimpleNamespace(info=info, error_before_exec=None, error_in_exec=None)
     )
     assert "Action required" in display_log[-1][-1]
-    assert "https://example.test" in display_log[-1][-1]
+    details = re.findall(r">([^<]*)</pre>", display_log[-1][-1])
+    assert details[-1] == "Assigned application: https://example.test"
 
 
 @pytest.mark.parametrize(
