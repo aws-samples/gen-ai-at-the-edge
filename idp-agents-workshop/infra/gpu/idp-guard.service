@@ -1,0 +1,25 @@
+[Unit]
+Description=Inference guard: API key check and request limits in front of vLLM
+Wants=network-online.target idp-vllm.service
+After=network-online.target idp-vllm.service
+StartLimitIntervalSec=600
+StartLimitBurst=3
+[Service]
+Type=exec
+User=idp-guard
+Group=idp-guard
+WorkingDirectory=/opt/idp/guard
+Environment=HOME=/var/cache/idp-guard
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/idp/venv/bin/uvicorn inference_guard:app --host 0.0.0.0 --port 8080 --workers 1 --limit-concurrency 64 --timeout-keep-alive 300 --no-access-log --no-proxy-headers
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=30
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/var/cache/idp-guard
+[Install]
+WantedBy=multi-user.target

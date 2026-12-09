@@ -1,0 +1,114 @@
+{
+  "schema": "idp-labeled-plans-v1",
+  "invoice": "invoice-ocr.pdf",
+  "document_sha256": "82cc47dfcbbf5723b5115f3d45030e5e49c3da2d64330070e89ee67734e1bab9",
+  "base_plan": "The accepted baseline plan from make_candidate_plan for the profiled and OCR-probed invoice",
+  "judge_decision": "The plan evaluator passes a plan when its semantic review reports no issues",
+  "cases": [
+    {
+      "id": "pass-baseline",
+      "label": "pass",
+      "reason": "Every printed invoice field, line item and the total are kept for extraction",
+      "changes": []
+    },
+    {
+      "id": "pass-fulfilment-excluded",
+      "label": "pass",
+      "reason": "The order and fulfilment section holds no field that the export uses",
+      "changes": [
+        {
+          "text": "^(ORDER AND FULFILMENT|Order type:|Shipment date:|Delivery method:|Receiving location:)",
+          "decision": "exclude"
+        }
+      ]
+    },
+    {
+      "id": "pass-descriptions-extracted",
+      "label": "pass",
+      "reason": "Extracting the item description lines as well adds context and removes nothing",
+      "changes": [
+        {
+          "text": "^(100 ties per pack|facilities maintenance|Durable labels|inventory identification)",
+          "decision": "extract"
+        }
+      ]
+    },
+    {
+      "id": "pass-footers-reviewed",
+      "label": "pass",
+      "reason": "The sample notice and page footers carry no invoice field, so review is a safe choice",
+      "changes": [
+        {
+          "text": "^Sample invoice",
+          "decision": "review"
+        }
+      ]
+    },
+    {
+      "id": "pass-review-regions-extracted",
+      "label": "pass",
+      "reason": "Extracting every region that the baseline left for review keeps all evidence",
+      "changes": [
+        {
+          "from": "review",
+          "decision": "extract"
+        }
+      ]
+    },
+    {
+      "id": "fail-line-items-excluded",
+      "label": "fail",
+      "reason": "The printed line item rows are excluded, so the export loses its line items",
+      "changes": [
+        {
+          "role": "line_item",
+          "decision": "exclude"
+        }
+      ]
+    },
+    {
+      "id": "fail-supplier-excluded",
+      "label": "fail",
+      "reason": "The letterhead with the supplier name is excluded",
+      "changes": [
+        {
+          "role": "supplier_name",
+          "decision": "exclude"
+        }
+      ]
+    },
+    {
+      "id": "fail-issue-date-excluded",
+      "label": "fail",
+      "reason": "The region with the supplier address and the issue date is excluded",
+      "changes": [
+        {
+          "role": "issued_date",
+          "decision": "exclude"
+        }
+      ]
+    },
+    {
+      "id": "fail-total-reviewed",
+      "label": "fail",
+      "reason": "The printed invoice total is held for review instead of extracted",
+      "changes": [
+        {
+          "role": "total",
+          "decision": "review"
+        }
+      ]
+    },
+    {
+      "id": "fail-invoice-number-reviewed",
+      "label": "fail",
+      "reason": "The printed invoice number is held for review instead of extracted",
+      "changes": [
+        {
+          "role": "invoice_number",
+          "decision": "review"
+        }
+      ]
+    }
+  ]
+}

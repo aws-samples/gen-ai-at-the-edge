@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invoice application</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to invoice workspace</a>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">I</span><div><strong>Invoice application</strong><span>Intelligent document processing agents</span></div></div>
+    <span id="capability" class="release-label">Connecting to application</span>
+  </header>
+  <main id="workspace">
+    <section class="intro" aria-labelledby="title">
+      <div><p class="eyebrow">SOURCE → DECISIONS → VERIFIED RESULTS</p><h1 id="title">Invoice workspace</h1><p id="goal">Loading the deployed workflow.</p></div>
+      <div class="workflow-controls" role="group" aria-label="Invoice workflow">
+        <button id="run-planning" class="primary" type="button" disabled>Run planning agent</button>
+        <button id="run-extraction" class="primary" type="button" disabled>Run extraction agent</button>
+        <button id="restart" type="button" disabled>Restart invoice workflow</button>
+        <p id="action-guidance" class="muted">Connecting to the invoice workflow.</p>
+      </div>
+    </section>
+    <div id="status" class="status-banner" role="status" aria-live="polite">Connecting to the invoice application.</div>
+    <div id="run-progress" class="run-progress" hidden>
+      <div class="progress-meta"><span id="progress-label"></span><span id="progress-value"></span></div>
+      <div id="progress-track" class="progress-track" role="progressbar" aria-labelledby="progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill" class="progress-fill"></span></div>
+    </div>
+    <ol id="steps" class="steps" aria-label="Workflow progress"></ol>
+    <dialog id="next-step" class="next-step" aria-labelledby="next-step-title" aria-describedby="next-step-text">
+      <h2 id="next-step-title"></h2>
+      <p id="next-step-text"></p>
+      <form method="dialog"><button id="next-step-ok" class="primary" value="ok">OK</button></form>
+    </dialog>
+    <div class="workspace-grid">
+      <section class="document-panel" aria-labelledby="document-title">
+        <div class="document-heading"><div><p class="eyebrow">THE SOURCE</p><h2 id="document-title">Supplied invoice</h2></div><a href="/api/invoices/sample-b/pdf" target="_blank" rel="noopener">Open original PDF ↗</a></div>
+        <div class="document-toolbar">
+          <div class="page-controls"><button id="previous" type="button" aria-label="Previous invoice page">←</button><span id="page-label">Page 1</span><button id="next" type="button" aria-label="Next invoice page">→</button></div>
+          <label for="zoom">Zoom <select id="zoom"><option value="100">Fit width</option><option value="125">125%</option><option value="150">150%</option><option value="200">200%</option></select></label>
+          <label class="overlay-toggle"><input id="show-overlays" type="checkbox" checked> Source rectangles</label>
+        </div>
+        <div id="viewport" class="viewport" tabindex="0" aria-label="Invoice page. Scroll to inspect the document.">
+          <div id="paper" class="paper"><img id="invoice-page" alt="Invoice page loading"><div id="overlays" class="overlays" aria-label="Source regions"></div></div>
+        </div>
+        <p id="page-activity" class="page-note">Page images preserve the PDF orientation and crop.</p>
+        <div id="region-legend" class="legend" aria-label="Rectangle meanings"><span class="planned">Selected in plan</span><span class="active">Active reader</span><span class="excluded">Excluded by plan</span><span class="review">Review</span><span class="accepted" hidden>Used in results</span><span class="not-exported" hidden>Not used in results</span><span class="failed">Failed</span></div>
+      </section>
+      <aside class="companion" aria-label="Decisions and results">
+        <div class="tabs" role="tablist" aria-label="Invoice views"><button id="tab-plan" role="tab" aria-controls="plan-panel" aria-selected="true" tabindex="0">Plan</button><button id="tab-results" role="tab" aria-controls="results-panel" aria-selected="false" tabindex="-1">Results</button></div>
+        <section id="inspector" class="inspector" aria-labelledby="source-title"><p class="eyebrow">SOURCE AND DECISION</p><h2 id="source-title">Select a source region</h2><div id="source-details"><p>Select a rectangle or View source and reason beside a result to understand its outcome and supporting evidence.</p></div></section>
+        <section id="plan-panel" class="view-panel" role="tabpanel" aria-labelledby="tab-plan"><div id="plan-content"></div></section>
+        <section id="results-panel" class="view-panel" role="tabpanel" aria-labelledby="tab-results" hidden><div id="result"></div></section>
+        <details class="activity"><summary>Execution activity <span id="event-count"></span></summary><ol id="events"></ol></details>
+      </aside>
+    </div>
+    <footer>Model choices use issued source references. Python checks govern acceptance. Recovery requires human oversight.</footer>
+  </main>
+</body>
+</html>

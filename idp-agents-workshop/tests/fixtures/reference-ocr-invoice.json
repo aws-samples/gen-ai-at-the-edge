@@ -1,0 +1,35 @@
+{
+  "fixture": "synthetic-scanned-ocr-invoice",
+  "source_file": "invoice-ocr.pdf",
+  "document_sha256": "82cc47dfcbbf5723b5115f3d45030e5e49c3da2d64330070e89ee67734e1bab9",
+  "purpose": "source-reading reference for offline validation; never supplied to the agent as evidence",
+  "pages": 2,
+  "values": {
+    "supplier": "HARBORLINE INDUSTRIAL SUPPLY",
+    "supplier_address": "410 Supply Park Drive, Pasadena, CA 91101",
+    "supplier_email": "accounts@harborline.example",
+    "invoice_number": "001824",
+    "purchase_order": "001842",
+    "currency": "USD",
+    "issued_date": "05 Oct 2026",
+    "due_date": "04 Nov 2026",
+    "line_items": [
+      {
+        "item": "ITEM-A",
+        "page": 1,
+        "quantity": "10",
+        "unit_price": "19.90",
+        "printed_line_amount": "199.00"
+      },
+      {
+        "item": "ITEM-B",
+        "page": 2,
+        "quantity": "2",
+        "unit_price": "5.50",
+        "printed_line_amount": "11.00"
+      }
+    ],
+    "printed_invoice_total": "210.00"
+  },
+  "notes": "Both pages are image-only; a successful OCR run does not guarantee correct recognition of the page-2 total. Printed values are independently confirmed from the rendered source."
+}

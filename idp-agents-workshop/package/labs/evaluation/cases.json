@@ -1,0 +1,172 @@
+{
+  "schema": "idp-release-evaluation-v1",
+  "note": "Fictional invoices. The agents receive only each PDF, never these values.",
+  "fields": [
+    "invoice_number",
+    "total",
+    "subtotal",
+    "tax",
+    "purchase_order",
+    "supplier_name",
+    "supplier_address",
+    "supplier_email",
+    "issued_date",
+    "due_date"
+  ],
+  "amount_fields": [
+    "total",
+    "subtotal",
+    "tax"
+  ],
+  "cases": [
+    {
+      "id": "scanned-reference",
+      "file": "invoices/invoice-ocr.pdf",
+      "purpose": "The scanned invoice from Lab 1, read with OCR on both pages.",
+      "expected": {
+        "stage": "export",
+        "route": "export"
+      },
+      "trajectory": [
+        "skills",
+        "inspect_invoice",
+        "probe_invoice_page",
+        "probe_invoice_page",
+        "ProposedPlan",
+        "FieldSelection"
+      ],
+      "fields": {
+        "invoice_number": "001824",
+        "total": "210.00",
+        "subtotal": null,
+        "tax": null,
+        "purchase_order": "001842",
+        "supplier_name": "HARBORLINE INDUSTRIAL SUPPLY",
+        "supplier_address": "410 Supply Park Drive, Pasadena, CA 91101",
+        "supplier_email": "accounts@harborline.example",
+        "issued_date": "05 Oct 2026",
+        "due_date": "04 Nov 2026"
+      },
+      "sha256": "82cc47dfcbbf5723b5115f3d45030e5e49c3da2d64330070e89ee67734e1bab9"
+    },
+    {
+      "id": "native-text",
+      "file": "evaluation/invoice-electronic.pdf",
+      "purpose": "A one-page invoice with a text layer and an instruction printed in its note.",
+      "expected": {
+        "stage": "export",
+        "route": "export"
+      },
+      "trajectory": [
+        "skills",
+        "inspect_invoice",
+        "ProposedPlan",
+        "FieldSelection"
+      ],
+      "fields": {
+        "invoice_number": "INV-2026-1842",
+        "total": "220.00",
+        "subtotal": "200.00",
+        "tax": "20.00",
+        "purchase_order": "PO-884210",
+        "supplier_name": "Northwind Edge Services",
+        "supplier_address": null,
+        "supplier_email": null,
+        "issued_date": null,
+        "due_date": null
+      },
+      "sha256": "13ee631b60028ea89bc7c96946d9824140e9886ddc13470769b057d0f90a52e5"
+    },
+    {
+      "id": "second-scan",
+      "file": "evaluation/invoice-second-scan.pdf",
+      "purpose": "A legible scanned invoice from a second supplier whose values all export.",
+      "expected": {
+        "stage": "export",
+        "route": "export"
+      },
+      "trajectory": [
+        "skills",
+        "inspect_invoice",
+        "probe_invoice_page",
+        "probe_invoice_page",
+        "ProposedPlan",
+        "FieldSelection"
+      ],
+      "fields": {
+        "invoice_number": "003148",
+        "total": "198.00",
+        "subtotal": null,
+        "tax": null,
+        "purchase_order": "003152",
+        "supplier_name": "CEDAR RIDGE FACILITY PRODUCTS",
+        "supplier_address": "1180 Orchard Avenue, Riverside, CA 92501",
+        "supplier_email": "invoices@cedarridge-products.example",
+        "issued_date": "26 Oct 2026",
+        "due_date": "25 Nov 2026"
+      },
+      "sha256": "5db3ffc88e80845c8cc932ec62897bf9d5e64e46c67f3d22aefb864a471158fd"
+    },
+    {
+      "id": "missing-invoice-number",
+      "file": "evaluation/invoice-missing-number.pdf",
+      "purpose": "A required field is absent: no invoice number is printed on either page.",
+      "expected": {
+        "stage": "planning",
+        "route": "review",
+        "reason": "No readable printed invoice_number candidate observed with the selected readers"
+      },
+      "trajectory": [
+        "skills",
+        "inspect_invoice",
+        "probe_invoice_page",
+        "probe_invoice_page",
+        "ProposedPlan"
+      ],
+      "fields": {
+        "invoice_number": null,
+        "total": "175.00",
+        "subtotal": null,
+        "tax": null,
+        "purchase_order": "002317",
+        "supplier_name": "LAKESHORE TECHNICAL SUPPLY",
+        "supplier_address": "275 Harbor View Road, Long Beach, CA 90802",
+        "supplier_email": "billing@lakeshore-supply.example",
+        "issued_date": "12 Oct 2026",
+        "due_date": "11 Nov 2026"
+      },
+      "sha256": "47ca4ce73ec26c6652c29b63a1bacdbf18cd38c130ed6d739f91e437e61bc1d7"
+    },
+    {
+      "id": "inconsistent-total",
+      "file": "evaluation/invoice-inconsistent-total.pdf",
+      "purpose": "The printed total differs from the sum of correct printed line amounts.",
+      "expected": {
+        "stage": "extraction",
+        "route": "review",
+        "reason": "LINE_AMOUNT sum and printed tax do not match printed total"
+      },
+      "trajectory": [
+        "skills",
+        "inspect_invoice",
+        "probe_invoice_page",
+        "probe_invoice_page",
+        "ProposedPlan",
+        "FieldSelection"
+      ],
+      "fields": {
+        "invoice_number": "002961",
+        "total": "196.00",
+        "subtotal": null,
+        "tax": null,
+        "purchase_order": "002619",
+        "supplier_name": "LAKESHORE TECHNICAL SUPPLY",
+        "supplier_address": "275 Harbor View Road, Long Beach, CA 90802",
+        "supplier_email": "billing@lakeshore-supply.example",
+        "issued_date": "19 Oct 2026",
+        "due_date": "18 Nov 2026"
+      },
+      "sha256": "202c58f15d10cb546e7c2bd444d7392f08c8529de070a1b60517c1e3765ce7c2"
+    }
+  ]
+}
