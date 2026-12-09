@@ -5,4 +5,4 @@ Flask==3.1.1
 Flask-WTF==1.2.2
 gevent==24.11.1
 requests>=2.31.0
-sentence-transformers==3.3.1
+sentence-transformers==5.6.0
