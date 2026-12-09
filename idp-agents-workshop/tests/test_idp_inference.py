@@ -139,13 +139,23 @@ def test_store_token_once_per_version(tmp_path):
     token, version = inference._read_api_key(
         FakeSession({"secretsmanager": secret()}), None, ARN
     )
-    first = inference._store_token(tmp_path, ARN, version, token)
-    second = inference._store_token(tmp_path, ARN, version, token)
+    first = inference._store_token(tmp_path, version, token)
+    second = inference._store_token(tmp_path, version, token)
     assert first == second and first.read_text() == KEY
+    assert first.parent.name == version
     assert os.stat(first).st_mode & 0o777 == 0o600
     assert os.stat(first.parent.parent).st_mode & 0o777 == 0o700
     with pytest.raises(ValueError):
-        inference._store_token(tmp_path, ARN, version, "B" * 48)
+        inference._store_token(tmp_path, version, "B" * 48)
+
+
+@pytest.mark.parametrize(
+    "version", ["../" + "a" * 32, "a" * 31, "a/" * 20, "a" * 65, 7]
+)
+def test_store_token_rejects_unsafe_version_ids(tmp_path, version):
+    with pytest.raises(ValueError, match="invalid version ID"):
+        inference._store_token(tmp_path, version, KEY)
+    assert not (tmp_path / ".state").exists()
 
 
 def test_parameter_name_rule():

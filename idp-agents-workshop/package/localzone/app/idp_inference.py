@@ -5,7 +5,6 @@ an http:// address with a private IPv4 host and the /v1 path, sends no proxy tra
 follows no redirects. The API key stays in a file with mode 0600.
 """
 
-import hashlib
 import ipaddress
 import json
 import os
@@ -33,6 +32,7 @@ REQUEST_TIMEOUT = 240
 PARAMETER_PATTERN = r"/idp-agents/[A-Za-z0-9_.-]+/inference"
 # B105: a format rule and a variable name below, not credentials.
 TOKEN_PATTERN = r"[A-Za-z0-9_-]{32,128}"  # nosec B105
+VERSION_PATTERN = r"[A-Za-z0-9-]{32,64}"  # Secrets Manager version ID
 # These values name configuration variables and contain no credentials.
 ENVIRONMENT_FIELDS = {
     "base_url": "IDP_INFERENCE_URL",
@@ -226,7 +226,7 @@ def _read_api_key(session, options, secret_arn: str) -> tuple[str, str]:
             or not isinstance(raw, str)
             or len(raw.encode("utf-8")) > 4096
             or not isinstance(version, str)
-            or not 32 <= len(version) <= 64
+            or not re.fullmatch(VERSION_PATTERN, version)
         ):
             raise ValueError
         token = json.loads(raw)["api_key"]
@@ -237,8 +237,10 @@ def _read_api_key(session, options, secret_arn: str) -> tuple[str, str]:
     return token, version
 
 
-def _store_token(root: Path, secret_arn: str, version: str, token: str) -> Path:
+def _store_token(root: Path, version: str, token: str) -> Path:
     """Write the API key once per secret version into a 0700 directory, as mode 0600."""
+    if not isinstance(version, str) or not re.fullmatch(VERSION_PATTERN, version):
+        raise ValueError("The API key secret has an invalid version ID.")
     credentials = root / ".state/inference"
     if root.is_symlink() or not root.is_dir():
         raise ValueError(
@@ -249,8 +251,7 @@ def _store_token(root: Path, secret_arn: str, version: str, token: str) -> Path:
             raise ValueError("API key directories must not use symbolic links.")
         directory.mkdir(mode=0o700, exist_ok=True)
         directory.chmod(0o700)
-    fingerprint = hashlib.sha256(f"{secret_arn}:{version}".encode()).hexdigest()
-    destination = credentials / fingerprint
+    destination = credentials / version
     if destination.is_symlink():
         raise ValueError("API key directories must not use symbolic links.")
     if not destination.exists():
@@ -304,7 +305,7 @@ def _parameter_settings(parameter_name: str) -> dict:
     _connection(values)
     secret_arn = settings["credential_secret_arn"]
     token, version = _read_api_key(session, options, secret_arn)
-    values["token_file"] = str(_store_token(root, secret_arn, version, token))
+    values["token_file"] = str(_store_token(root, version, token))
     return values
 
 

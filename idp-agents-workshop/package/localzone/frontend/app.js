@@ -58,7 +58,7 @@ function replacePanel(target, signature, content) {
     const replacement = [...target.querySelectorAll("[data-focus-key]")]
       .find((node) => node.dataset.focusKey === focused);
     const tab = target.closest('[role="tabpanel"]')?.getAttribute("aria-labelledby");
-    (replacement || $(tab))?.focus({preventScroll: true});
+    (replacement || document.getElementById(tab))?.focus({preventScroll: true});
   }
   if (scroller) target.querySelector(".region-list, .table-scroll")?.scrollTo(0, scroll);
 }

@@ -103,7 +103,6 @@ def test_api_key_is_never_stored_through_a_linked_workspace(tmp_path):
     workspace.mkdir()
     linked = tmp_path / "linked-workshop"
     linked.symlink_to(workspace, target_is_directory=True)
-    secret = "arn:aws:secretsmanager:us-west-2:123456789012:secret:fixture-ABC123"
     with pytest.raises(ValueError, match="must not be a symbolic link"):
-        helper._store_token(linked, secret, "1" * 32, "a" * 64)
+        helper._store_token(linked, "1" * 32, "a" * 64)
     assert not (workspace / ".state").exists()
