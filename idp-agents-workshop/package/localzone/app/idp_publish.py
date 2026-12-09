@@ -53,7 +53,6 @@ from botocore.config import Config
 
 from botocore.exceptions import ClientError
 
-
 REGION = "us-west-2"
 
 
