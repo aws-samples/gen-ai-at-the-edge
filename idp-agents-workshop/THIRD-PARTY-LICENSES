@@ -635,8 +635,8 @@ tesseract 5.5.1
   Apache-2.0  https://anaconda.org/conda-forge/tesseract
 bandit 1.9.4
   Apache-2.0  https://pypi.org/project/bandit/1.9.4/
-black 25.1.0
-  MIT  https://pypi.org/project/black/25.1.0/
+black 26.10.1
+  MIT  https://pypi.org/project/black/26.10.1/
 debugpy 1.8.22
   MIT  https://pypi.org/project/debugpy/1.8.22/
 fastjsonschema 2.22.3
@@ -685,6 +685,8 @@ protobuf 7.36.2
   3-Clause BSD License  https://pypi.org/project/protobuf/7.36.2/
 pytest 9.2.0
   MIT  https://pypi.org/project/pytest/9.2.0/
+pytokens 0.4.1
+  MIT License  https://pypi.org/project/pytokens/0.4.1/
 pyzmq 27.3.0
   BSD-3-Clause  https://pypi.org/project/pyzmq/27.3.0/
 reportlab 4.5.1

@@ -739,13 +739,11 @@ def test_browser_source_navigation_alignment_keyboard_and_honest_states(
         page.wait_for_function(
             "document.querySelector('.region.selected .box-label').textContent === 'Not used in results'"
         )
-        page.evaluate(
-            """() => {
+        page.evaluate("""() => {
                 state.run.export = null;
                 state.run.status = "running";
                 render();
-            }"""
-        )
+            }""")
         assert (
             page.locator(".region.selected .box-label").inner_text()
             == "Selected in plan"
