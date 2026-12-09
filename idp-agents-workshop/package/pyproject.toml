@@ -33,7 +33,7 @@ studio = [
   "nbformat>=5,<6",
   "pytest>=8,<10",
   "reportlab>=4,<5",
-  "black==25.1.0",
+  "black==26.10.1",
   "bandit>=1.8,<2",
   # The labs install this package in editable mode without build isolation.
   "setuptools>=69",
