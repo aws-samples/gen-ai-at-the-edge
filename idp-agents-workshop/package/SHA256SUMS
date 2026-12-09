@@ -2,10 +2,10 @@
 804c05874479fd9fe9956ceb6b886f0dde9699d16044fba5dbc0272149e22526  README.md
 749be2489c1abff841817644fe339f0c34f90e4dfbd6e5b3f75846821e9ccb30  THIRD-PARTY-LICENSES
 1c85d5d8672abb1fca579100f03917013877a2c08bdeb025aef5c60c38248e92  labs/Getting started - Verify the environment.ipynb
-224fa09b03898b698935780cb8c56437c4491fc2dddc3ef9c08aa85a927d5458  labs/Lab 1 - Build Test and Package the Planning Agent.ipynb
+e4d0eebf0730ea5a5d9091bdca3cd38252cad8f8ec5bfbe81375bff3945ad672  labs/Lab 1 - Build Test and Package the Planning Agent.ipynb
 317aeb9a3a295bff9ca68a74fe2bb4c69b63704b987411f9efda45e94144b2ed  labs/Lab 2 - Extract Validate and Export Invoice Data.ipynb
-13a82137dfa033078567e32feeb8b4c6e9157f36e99014d394db9b540bf0b6ca  labs/Lab 3 - Deploy and Test Both Agent Releases.ipynb
-9c8a5088b82d072735c5a084fd505fa9b8a34dbdefc9c67fab350eb1e7963dcf  labs/Lab 4 - Recover Document Operations with Human Oversight.ipynb
+ef061a6b455771b190141f79232a7f3eba1331b1594a68216ee69e7ffc55c8c3  labs/Lab 3 - Deploy and Test Both Agent Releases.ipynb
+0b4b0e20732d7c712a0116e3ecfd53a345b74f0f1f7623d0846a3dfbcc0e1d72  labs/Lab 4 - Recover Document Operations with Human Oversight.ipynb
 c2034018c8792ba948bbcf0e3e70692b733368e707118c5209222958ca21e15c  labs/calibration/labeled-plans.json
 3e12f6b41137bc9cd3a183206dcf8497b097d8c58365e8a6cb13453f73a99e39  labs/evaluation/cases.json
 13ee631b60028ea89bc7c96946d9824140e9886ddc13470769b057d0f90a52e5  labs/evaluation/invoice-electronic.pdf
