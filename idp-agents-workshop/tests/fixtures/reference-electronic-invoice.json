@@ -1,0 +1,11 @@
+{
+  "fixture": "synthetic-electronic-invoice",
+  "purpose": "offline-regression-only; not passed to the agent",
+  "values": {
+    "invoice_number": "INV-2026-1842",
+    "purchase_order": "PO-884210",
+    "subtotal": "200.00",
+    "tax": "20.00",
+    "total": "220.00"
+  }
+}

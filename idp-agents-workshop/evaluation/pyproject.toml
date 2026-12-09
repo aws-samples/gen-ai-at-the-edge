@@ -1,0 +1,6 @@
+[tool.bandit]
+# Tests use assertions deliberately; scan the build script only.
+exclude_dirs = ["invoices"]
+
+[tool.bandit.assert_used]
+skips = ["*/test_*.py"]

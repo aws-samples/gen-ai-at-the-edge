@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="335" viewBox="0 0 1200 335" role="img" aria-labelledby="t">
+<title id="t">Five steps of intelligent document processing and the labs that build them</title>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#232F3E"/></marker></defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#232F3E" text-anchor="middle">
+<rect x="20" y="20" width="200" height="150" rx="8" fill="#F2F3F3" stroke="#232F3E" stroke-width="2"/>
+<text x="120.0" y="54" font-size="15">Step 1</text>
+<text x="120.0" y="86" font-size="20" font-weight="bold">Capture invoices</text>
+<text x="120.0" y="120" font-size="15">Admit the PDF by its</text>
+<text x="120.0" y="142" font-size="15">SHA-256 digest</text>
+<line x1="220" y1="95.0" x2="258" y2="95.0" stroke="#232F3E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="260" y="20" width="200" height="150" rx="8" fill="#F2F3F3" stroke="#232F3E" stroke-width="2"/>
+<text x="360.0" y="54" font-size="15">Step 2</text>
+<text x="360.0" y="86" font-size="20" font-weight="bold">Profile and plan</text>
+<text x="360.0" y="120" font-size="15">The planning agent</text>
+<text x="360.0" y="142" font-size="15">proposes a reading plan</text>
+<line x1="460" y1="95.0" x2="498" y2="95.0" stroke="#232F3E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="500" y="20" width="200" height="150" rx="8" fill="#F2F3F3" stroke="#232F3E" stroke-width="2"/>
+<text x="600.0" y="54" font-size="15">Step 3</text>
+<text x="600.0" y="86" font-size="20" font-weight="bold">Extract data</text>
+<text x="600.0" y="120" font-size="15">The agent selects</text>
+<text x="600.0" y="142" font-size="15">source-bound candidates</text>
+<line x1="700" y1="95.0" x2="738" y2="95.0" stroke="#232F3E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="740" y="20" width="200" height="150" rx="8" fill="#F2F3F3" stroke="#232F3E" stroke-width="2"/>
+<text x="840.0" y="54" font-size="15">Step 4</text>
+<text x="840.0" y="86" font-size="20" font-weight="bold">Validate data</text>
+<text x="840.0" y="120" font-size="15">Python checks the</text>
+<text x="840.0" y="142" font-size="15">amounts with Decimal</text>
+<line x1="940" y1="95.0" x2="978" y2="95.0" stroke="#232F3E" stroke-width="2" marker-end="url(#a)"/>
+<rect x="980" y="20" width="200" height="150" rx="8" fill="#F2F3F3" stroke="#232F3E" stroke-width="2"/>
+<text x="1080.0" y="54" font-size="15">Step 5</text>
+<text x="1080.0" y="86" font-size="20" font-weight="bold">Export to JSON</text>
+<text x="1080.0" y="120" font-size="15">Save the accepted</text>
+<text x="1080.0" y="142" font-size="15">invoice data as JSON</text>
+<path d="M20 185 V205 H460 V185" fill="none" stroke="#232F3E" stroke-width="2"/>
+<line x1="240.0" y1="205" x2="240.0" y2="225" stroke="#232F3E" stroke-width="2"/>
+<rect x="40.0" y="225" width="400" height="90" rx="8" fill="#FFFFFF" stroke="#232F3E" stroke-width="2"/>
+<text x="240.0" y="258" font-size="18" font-weight="bold">Lab 1: Build the planning agent</text>
+<text x="240.0" y="288" font-size="15">An evaluator reviews the reading plan</text>
+<path d="M500 185 V205 H1180 V185" fill="none" stroke="#232F3E" stroke-width="2"/>
+<line x1="840.0" y1="205" x2="840.0" y2="225" stroke="#232F3E" stroke-width="2"/>
+<rect x="640.0" y="225" width="400" height="90" rx="8" fill="#FFFFFF" stroke="#232F3E" stroke-width="2"/>
+<text x="840.0" y="258" font-size="18" font-weight="bold">Lab 2: Extract, validate and export</text>
+<text x="840.0" y="288" font-size="15">Python validates the extracted fields</text>
+</g>
+</svg>

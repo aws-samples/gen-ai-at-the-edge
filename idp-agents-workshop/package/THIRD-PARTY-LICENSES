@@ -1,0 +1,705 @@
+THIRD-PARTY SOFTWARE NOTICES
+
+The workshop installs the components below from their public sources. Each component
+remains under its own license, which its project page or license link provides. The
+licenses below are those that each publisher declares in its package metadata.
+
+MODEL
+Qwen/Qwen3.5-9B, revision c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  Apache-2.0  https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/LICENSE
+
+GPU INSTANCE (vLLM and its Python packages)
+The nvidia-* packages are NVIDIA software under the NVIDIA license terms on their project pages.
+Jinja2 3.1.6
+  BSD License  https://pypi.org/project/Jinja2/3.1.6/
+MarkupSafe 3.0.3
+  BSD-3-Clause  https://pypi.org/project/MarkupSafe/3.0.3/
+PyJWT 2.14.0
+  MIT  https://pypi.org/project/PyJWT/2.14.0/
+PyYAML 6.0.3
+  MIT  https://pypi.org/project/PyYAML/6.0.3/
+Pygments 2.21.0
+  BSD-2-Clause  https://pypi.org/project/Pygments/2.21.0/
+agent-detector 2.0.0
+  MIT  https://pypi.org/project/agent-detector/2.0.0/
+aiohappyeyeballs 2.7.1
+  PSF-2.0  https://pypi.org/project/aiohappyeyeballs/2.7.1/
+aiohttp 3.14.3
+  Apache-2.0 AND MIT  https://pypi.org/project/aiohttp/3.14.3/
+aiosignal 1.4.0
+  Apache 2.0  https://pypi.org/project/aiosignal/1.4.0/
+annotated-doc 0.0.5
+  MIT  https://pypi.org/project/annotated-doc/0.0.5/
+annotated-types 0.8.0
+  MIT  https://pypi.org/project/annotated-types/0.8.0/
+anthropic 1.5.0
+  MIT  https://pypi.org/project/anthropic/1.5.0/
+anyio 4.15.1
+  MIT  https://pypi.org/project/anyio/4.15.1/
+apache-tvm-ffi 0.1.11
+  Apache 2.0  https://pypi.org/project/apache-tvm-ffi/0.1.11/
+astor 0.8.1
+  BSD-3-Clause  https://pypi.org/project/astor/0.8.1/
+attrs 26.1.0
+  MIT  https://pypi.org/project/attrs/26.1.0/
+blake3 1.0.9
+  CC0-1.0 OR Apache-2.0  https://pypi.org/project/blake3/1.0.9/
+cachetools 7.1.8
+  MIT  https://pypi.org/project/cachetools/7.1.8/
+cbor2 6.1.4
+  MIT  https://pypi.org/project/cbor2/6.1.4/
+certifi 2026.7.22
+  MPL-2.0  https://pypi.org/project/certifi/2026.7.22/
+cffi 2.1.1
+  MIT-0  https://pypi.org/project/cffi/2.1.1/
+charset-normalizer 3.5.1
+  MIT  https://pypi.org/project/charset-normalizer/3.5.1/
+click 8.5.0
+  BSD-3-Clause  https://pypi.org/project/click/8.5.0/
+cloudpickle 3.1.2
+  BSD-3-Clause  https://pypi.org/project/cloudpickle/3.1.2/
+compressed-tensors 0.17.0
+  Apache 2.0  https://pypi.org/project/compressed-tensors/0.17.0/
+cryptography 50.0.1
+  Apache-2.0 OR BSD-3-Clause  https://pypi.org/project/cryptography/50.0.1/
+cuda-bindings 13.4.1
+  Apache-2.0  https://pypi.org/project/cuda-bindings/13.4.1/
+cuda-core 1.2.0
+  Apache-2.0  https://pypi.org/project/cuda-core/1.2.0/
+cuda-pathfinder 1.8.1
+  Apache-2.0  https://pypi.org/project/cuda-pathfinder/1.8.1/
+cuda-python 13.4.1
+  Apache-2.0  https://pypi.org/project/cuda-python/13.4.1/
+cuda-tile 1.6.0
+  Apache-2.0  https://pypi.org/project/cuda-tile/1.6.0/
+cuda-toolkit 13.0.3.0
+  See the project page  https://pypi.org/project/cuda-toolkit/13.0.3.0/
+depyf 0.20.0
+  MIT  https://pypi.org/project/depyf/0.20.0/
+detect-installer 0.2.1
+  0BSD  https://pypi.org/project/detect-installer/0.2.1/
+dill 0.4.1
+  BSD-3-Clause  https://pypi.org/project/dill/0.4.1/
+dnspython 2.8.0
+  ISC  https://pypi.org/project/dnspython/2.8.0/
+docstring_parser 0.18.0
+  MIT  https://pypi.org/project/docstring_parser/0.18.0/
+einops 0.8.2
+  MIT  https://pypi.org/project/einops/0.8.2/
+email-validator 2.3.0
+  Unlicense  https://pypi.org/project/email-validator/2.3.0/
+fastapi 0.136.3
+  MIT  https://pypi.org/project/fastapi/0.136.3/
+fastapi-cli 0.0.32
+  MIT  https://pypi.org/project/fastapi-cli/0.0.32/
+fastapi-cloud-cli 0.26.0
+  MIT  https://pypi.org/project/fastapi-cloud-cli/0.26.0/
+fastar 0.12.0
+  MIT License  https://pypi.org/project/fastar/0.12.0/
+fastsafetensors 0.4.0
+  Apache-2.0  https://pypi.org/project/fastsafetensors/0.4.0/
+filelock 3.32.6
+  MIT  https://pypi.org/project/filelock/3.32.6/
+flashinfer-python 0.6.18
+  Apache-2.0  https://pypi.org/project/flashinfer-python/0.6.18/
+frozenlist 1.8.0
+  Apache-2.0  https://pypi.org/project/frozenlist/1.8.0/
+fsspec 2026.7.0
+  See the project page  https://pypi.org/project/fsspec/2026.7.0/
+googleapis-common-protos 1.75.3
+  Apache-2.0  https://pypi.org/project/googleapis-common-protos/1.75.3/
+grpcio 1.83.1
+  Apache-2.0  https://pypi.org/project/grpcio/1.83.1/
+h11 0.16.0
+  MIT  https://pypi.org/project/h11/0.16.0/
+hf-xet 1.6.0
+  Apache-2.0  https://pypi.org/project/hf-xet/1.6.0/
+httpcore 1.0.9
+  BSD-3-Clause  https://pypi.org/project/httpcore/1.0.9/
+httpcore2 2.12.0
+  BSD-3-Clause  https://pypi.org/project/httpcore2/2.12.0/
+httptools 0.8.0
+  MIT  https://pypi.org/project/httptools/0.8.0/
+httpx 0.28.1
+  BSD-3-Clause  https://pypi.org/project/httpx/0.28.1/
+httpx2 2.12.0
+  BSD-3-Clause  https://pypi.org/project/httpx2/2.12.0/
+huggingface_hub 1.31.0
+  Apache-2.0  https://pypi.org/project/huggingface_hub/1.31.0/
+humming-kernels 0.1.12
+  See the project page  https://pypi.org/project/humming-kernels/0.1.12/
+idna 3.19
+  BSD-3-Clause  https://pypi.org/project/idna/3.19/
+ijson 3.5.1
+  BSD-3-Clause AND ISC  https://pypi.org/project/ijson/3.5.1/
+instanttensor 0.1.9
+  Apache License  https://pypi.org/project/instanttensor/0.1.9/
+interegular 0.3.3
+  MIT  https://pypi.org/project/interegular/0.3.3/
+jiter 0.17.0
+  MIT  https://pypi.org/project/jiter/0.17.0/
+jmespath 1.1.0
+  MIT  https://pypi.org/project/jmespath/1.1.0/
+jsonschema 4.26.0
+  MIT  https://pypi.org/project/jsonschema/4.26.0/
+jsonschema-specifications 2025.9.1
+  MIT  https://pypi.org/project/jsonschema-specifications/2025.9.1/
+lark 1.2.2
+  MIT  https://pypi.org/project/lark/1.2.2/
+llguidance 1.7.6
+  MIT  https://pypi.org/project/llguidance/1.7.6/
+llvmlite 0.47.0
+  BSD-2-Clause AND Apache-2.0 WITH LLVM-exception  https://pypi.org/project/llvmlite/0.47.0/
+lm-format-enforcer 0.11.3
+  MIT  https://pypi.org/project/lm-format-enforcer/0.11.3/
+loguru 0.7.3
+  MIT License  https://pypi.org/project/loguru/0.7.3/
+markdown-it-py 4.2.0
+  MIT License  https://pypi.org/project/markdown-it-py/4.2.0/
+mcp 2.2.0
+  MIT  https://pypi.org/project/mcp/2.2.0/
+mcp-types 2.2.0
+  MIT  https://pypi.org/project/mcp-types/2.2.0/
+mdurl 0.1.2
+  MIT License  https://pypi.org/project/mdurl/0.1.2/
+mistral_common 1.11.7
+  Apache-2.0  https://pypi.org/project/mistral_common/1.11.7/
+ml_dtypes 0.6.0
+  Apache-2.0  https://pypi.org/project/ml_dtypes/0.6.0/
+model-hosting-container-standards 0.1.16
+  Apache-2.0  https://pypi.org/project/model-hosting-container-standards/0.1.16/
+mpmath 1.3.0
+  BSD  https://pypi.org/project/mpmath/1.3.0/
+msgspec 0.21.1
+  BSD-3-Clause  https://pypi.org/project/msgspec/0.21.1/
+multidict 6.8.0
+  Apache License 2.0  https://pypi.org/project/multidict/6.8.0/
+nccl4py 0.5.0
+  Apache-2.0  https://pypi.org/project/nccl4py/0.5.0/
+networkx 3.6.1
+  BSD-3-Clause  https://pypi.org/project/networkx/3.6.1/
+ninja 1.13.2
+  Apache-2.0  https://pypi.org/project/ninja/1.13.2/
+numba 0.65.0
+  BSD  https://pypi.org/project/numba/0.65.0/
+numpy 2.3.5
+  BSD License  https://pypi.org/project/numpy/2.3.5/
+nvidia-cublas 13.1.1.3
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cublas/13.1.1.3/
+nvidia-cuda-cccl 13.3.4.2.1
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-cccl/13.3.4.2.1/
+nvidia-cuda-crt 13.4.59
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-crt/13.4.59/
+nvidia-cuda-cupti 13.0.85
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-cupti/13.0.85/
+nvidia-cuda-nvcc 13.4.59
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-nvcc/13.4.59/
+nvidia-cuda-nvdisasm 13.4.49
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-nvdisasm/13.4.49/
+nvidia-cuda-nvrtc 13.0.88
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cuda-nvrtc/13.0.88/
+nvidia-cuda-runtime 13.0.96
+  See the project page  https://pypi.org/project/nvidia-cuda-runtime/13.0.96/
+nvidia-cudnn-cu13 9.20.0.48
+  See the project page  https://pypi.org/project/nvidia-cudnn-cu13/9.20.0.48/
+nvidia-cudnn-frontend 1.29.0
+  Apache-2.0 AND MIT  https://pypi.org/project/nvidia-cudnn-frontend/1.29.0/
+nvidia-cufft 12.0.0.61
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cufft/12.0.0.61/
+nvidia-cufile 1.15.1.6
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cufile/1.15.1.6/
+nvidia-curand 10.4.0.35
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-curand/10.4.0.35/
+nvidia-cusolver 12.0.4.66
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cusolver/12.0.4.66/
+nvidia-cusparse 12.6.3.3
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-cusparse/12.6.3.3/
+nvidia-cusparselt-cu13 0.8.1
+  NVIDIA Proprietary Software  https://pypi.org/project/nvidia-cusparselt-cu13/0.8.1/
+nvidia-cutlass-dsl 4.6.2
+  Other/Proprietary License  https://pypi.org/project/nvidia-cutlass-dsl/4.6.2/
+nvidia-cutlass-dsl-libs-base 4.6.2
+  Other/Proprietary License  https://pypi.org/project/nvidia-cutlass-dsl-libs-base/4.6.2/
+nvidia-cutlass-dsl-libs-core 4.6.2
+  Other/Proprietary License  https://pypi.org/project/nvidia-cutlass-dsl-libs-core/4.6.2/
+nvidia-cutlass-dsl-libs-cu12 4.6.2
+  Other/Proprietary License  https://pypi.org/project/nvidia-cutlass-dsl-libs-cu12/4.6.2/
+nvidia-cutlass-dsl-libs-cu13 4.6.2
+  Other/Proprietary License  https://pypi.org/project/nvidia-cutlass-dsl-libs-cu13/4.6.2/
+nvidia-ml-py 13.610.43
+  BSD  https://pypi.org/project/nvidia-ml-py/13.610.43/
+nvidia-nccl-cu13 2.29.7
+  See the project page  https://pypi.org/project/nvidia-nccl-cu13/2.29.7/
+nvidia-nvjitlink 13.4.52
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-nvjitlink/13.4.52/
+nvidia-nvshmem-cu13 3.4.5
+  See the project page  https://pypi.org/project/nvidia-nvshmem-cu13/3.4.5/
+nvidia-nvtx 13.0.85
+  Apache 2.0  https://pypi.org/project/nvidia-nvtx/13.0.85/
+nvidia-nvvm 13.4.59
+  LicenseRef-NVIDIA-Proprietary  https://pypi.org/project/nvidia-nvvm/13.4.59/
+nvtx 0.2.15
+  See the project page  https://pypi.org/project/nvtx/0.2.15/
+openai 3.13.0
+  Apache-2.0  https://pypi.org/project/openai/3.13.0/
+openai-harmony 0.0.8
+  See the project page  https://pypi.org/project/openai-harmony/0.0.8/
+opencv-python-headless 5.0.0.93
+  Apache 2.0  https://pypi.org/project/opencv-python-headless/5.0.0.93/
+opentelemetry-api 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-api/1.44.0/
+opentelemetry-exporter-otlp 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp/1.44.0/
+opentelemetry-exporter-otlp-proto-common 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/1.44.0/
+opentelemetry-exporter-otlp-proto-grpc 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-proto-grpc/1.44.0/
+opentelemetry-exporter-otlp-proto-http 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-proto-http/1.44.0/
+opentelemetry-proto 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-proto/1.44.0/
+opentelemetry-sdk 1.44.0
+  Apache-2.0  https://pypi.org/project/opentelemetry-sdk/1.44.0/
+opentelemetry-semantic-conventions 0.65b0
+  Apache-2.0  https://pypi.org/project/opentelemetry-semantic-conventions/0.65b0/
+opentelemetry-semantic-conventions-ai 0.5.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-semantic-conventions-ai/0.5.1/
+outlines_core 0.2.14
+  Apache-2.0  https://pypi.org/project/outlines_core/0.2.14/
+packaging 26.3
+  Apache-2.0 OR BSD-2-Clause  https://pypi.org/project/packaging/26.3/
+partial-json-parser 0.2.1.1.post7
+  MIT  https://pypi.org/project/partial-json-parser/0.2.1.1.post7/
+pillow 12.3.0
+  MIT-CMU  https://pypi.org/project/pillow/12.3.0/
+prometheus-fastapi-instrumentator 8.1.0
+  ISC  https://pypi.org/project/prometheus-fastapi-instrumentator/8.1.0/
+prometheus_client 0.26.0
+  Apache-2.0 AND BSD-2-Clause  https://pypi.org/project/prometheus_client/0.26.0/
+propcache 0.5.2
+  Apache-2.0  https://pypi.org/project/propcache/0.5.2/
+protobuf 6.33.6
+  3-Clause BSD License  https://pypi.org/project/protobuf/6.33.6/
+psutil 7.2.2
+  BSD-3-Clause  https://pypi.org/project/psutil/7.2.2/
+py-cpuinfo 9.0.0
+  MIT  https://pypi.org/project/py-cpuinfo/9.0.0/
+pybase64 1.5.0
+  BSD-2-Clause  https://pypi.org/project/pybase64/1.5.0/
+pycountry 26.2.16
+  LGPL-2.1-only  https://pypi.org/project/pycountry/26.2.16/
+pycparser 3.0
+  BSD-3-Clause  https://pypi.org/project/pycparser/3.0/
+pydantic 2.13.5
+  MIT  https://pypi.org/project/pydantic/2.13.5/
+pydantic-extra-types 2.11.1
+  MIT  https://pypi.org/project/pydantic-extra-types/2.11.1/
+pydantic-settings 2.15.0
+  MIT  https://pypi.org/project/pydantic-settings/2.15.0/
+pydantic_core 2.46.5
+  MIT  https://pypi.org/project/pydantic_core/2.46.5/
+pynvvideocodec 2.0.4
+  MIT  https://pypi.org/project/pynvvideocodec/2.0.4/
+python-dotenv 1.2.3
+  BSD-3-Clause  https://pypi.org/project/python-dotenv/1.2.3/
+python-json-logger 4.2.0
+  BSD-2-Clause  https://pypi.org/project/python-json-logger/4.2.0/
+python-multipart 0.0.32
+  Apache-2.0  https://pypi.org/project/python-multipart/0.0.32/
+pyzmq 27.2.0
+  BSD-3-Clause  https://pypi.org/project/pyzmq/27.2.0/
+quack-kernels 0.6.4
+  See the project page  https://pypi.org/project/quack-kernels/0.6.4/
+referencing 0.37.0
+  MIT  https://pypi.org/project/referencing/0.37.0/
+regex 2026.9.10
+  Apache-2.0 AND CNRI-Python  https://pypi.org/project/regex/2026.9.10/
+requests 2.34.2
+  Apache-2.0  https://pypi.org/project/requests/2.34.2/
+rich 15.0.0
+  MIT  https://pypi.org/project/rich/15.0.0/
+rich-toolkit 0.20.5
+  MIT  https://pypi.org/project/rich-toolkit/0.20.5/
+rignore 0.8.1
+  MIT  https://pypi.org/project/rignore/0.8.1/
+rpds-py 2026.6.3
+  MIT  https://pypi.org/project/rpds-py/2026.6.3/
+safetensors 0.8.0
+  Apache Software License  https://pypi.org/project/safetensors/0.8.0/
+sentencepiece 0.2.2
+  Apache-2.0  https://pypi.org/project/sentencepiece/0.2.2/
+sentry-sdk 2.69.1
+  MIT  https://pypi.org/project/sentry-sdk/2.69.1/
+setproctitle 1.3.7
+  BSD-3-Clause  https://pypi.org/project/setproctitle/1.3.7/
+setuptools 80.10.2
+  MIT  https://pypi.org/project/setuptools/80.10.2/
+shellingham 1.5.4
+  ISC License  https://pypi.org/project/shellingham/1.5.4/
+six 1.17.0
+  MIT  https://pypi.org/project/six/1.17.0/
+sniffio 1.3.1
+  MIT OR Apache-2.0  https://pypi.org/project/sniffio/1.3.1/
+sse-starlette 3.4.11
+  BSD-3-Clause  https://pypi.org/project/sse-starlette/3.4.11/
+starlette 1.6.0
+  BSD-3-Clause  https://pypi.org/project/starlette/1.6.0/
+supervisor 4.3.0
+  BSD-derived (http://www.repoze.org/LICENSE.txt)  https://pypi.org/project/supervisor/4.3.0/
+sympy 1.14.0
+  BSD  https://pypi.org/project/sympy/1.14.0/
+tabulate 0.10.0
+  MIT  https://pypi.org/project/tabulate/0.10.0/
+tiktoken 0.14.0
+  MIT License  https://pypi.org/project/tiktoken/0.14.0/
+tilelang 0.1.12
+  MIT  https://pypi.org/project/tilelang/0.1.12/
+tokenizers 0.23.2
+  Apache Software License  https://pypi.org/project/tokenizers/0.23.2/
+tokenspeed-mla 0.1.8
+  MIT License  https://pypi.org/project/tokenspeed-mla/0.1.8/
+tokenspeed-triton 3.8.10.post20260906
+  MIT  https://pypi.org/project/tokenspeed-triton/3.8.10.post20260906/
+torch 2.13.0
+  See the project page  https://pypi.org/project/torch/2.13.0/
+torch_c_dlpack_ext 0.1.5
+  Apache License  https://pypi.org/project/torch_c_dlpack_ext/0.1.5/
+torchaudio 2.11.0
+  BSD License  https://pypi.org/project/torchaudio/2.11.0/
+torchcodec 0.16.0
+  See the project page  https://pypi.org/project/torchcodec/0.16.0/
+torchvision 0.28.0
+  BSD  https://pypi.org/project/torchvision/0.28.0/
+tqdm 4.70.1
+  MPL-2.0 AND MIT  https://pypi.org/project/tqdm/4.70.1/
+transformers 5.17.0
+  Apache 2.0 License  https://pypi.org/project/transformers/5.17.0/
+triton 3.7.1
+  MIT License  https://pypi.org/project/triton/3.7.1/
+truststore 0.10.4
+  MIT  https://pypi.org/project/truststore/0.10.4/
+typer 0.27.2
+  MIT  https://pypi.org/project/typer/0.27.2/
+typing-inspection 0.4.4
+  MIT  https://pypi.org/project/typing-inspection/0.4.4/
+typing_extensions 4.16.0
+  PSF-2.0  https://pypi.org/project/typing_extensions/4.16.0/
+urllib3 2.7.0
+  MIT  https://pypi.org/project/urllib3/2.7.0/
+uvicorn 0.52.4
+  BSD-3-Clause  https://pypi.org/project/uvicorn/0.52.4/
+uvloop 0.22.1
+  MIT License  https://pypi.org/project/uvloop/0.22.1/
+vllm 0.29.0
+  Apache-2.0  https://pypi.org/project/vllm/0.29.0/
+watchfiles 1.2.0
+  MIT  https://pypi.org/project/watchfiles/1.2.0/
+websockets 17.1
+  BSD-3-Clause  https://pypi.org/project/websockets/17.1/
+xgrammar 0.2.6
+  Apache 2.0  https://pypi.org/project/xgrammar/0.2.6/
+yarl 1.24.5
+  Apache-2.0  https://pypi.org/project/yarl/1.24.5/
+z3-solver 4.15.4.0
+  MIT License  https://pypi.org/project/z3-solver/4.15.4.0/
+
+APPLICATION INSTANCE (Python packages)
+annotated-doc 0.0.7
+  MIT  https://pypi.org/project/annotated-doc/0.0.7/
+annotated-types 0.8.0
+  MIT  https://pypi.org/project/annotated-types/0.8.0/
+anyio 4.16.0
+  MIT  https://pypi.org/project/anyio/4.16.0/
+asttokens 3.0.2
+  Apache 2.0  https://pypi.org/project/asttokens/3.0.2/
+attrs 26.1.0
+  MIT  https://pypi.org/project/attrs/26.1.0/
+aws-bedrock-token-generator 1.1.0
+  Apache-2.0  https://pypi.org/project/aws-bedrock-token-generator/1.1.0/
+boto3 1.44.19
+  Apache-2.0  https://pypi.org/project/boto3/1.44.19/
+botocore 1.44.19
+  Apache-2.0  https://pypi.org/project/botocore/1.44.19/
+certifi 2026.11.20
+  MPL-2.0  https://pypi.org/project/certifi/2026.11.20/
+cffi 2.1.1
+  MIT-0  https://pypi.org/project/cffi/2.1.1/
+charset-normalizer 3.5.3
+  MIT  https://pypi.org/project/charset-normalizer/3.5.3/
+click 8.5.1
+  BSD-3-Clause  https://pypi.org/project/click/8.5.1/
+comm 0.2.3
+  BSD 3-Clause License  https://pypi.org/project/comm/0.2.3/
+cryptography 51.0.1
+  Apache-2.0 OR BSD-3-Clause  https://pypi.org/project/cryptography/51.0.1/
+distro 1.9.0
+  Apache License, Version 2.0  https://pypi.org/project/distro/1.9.0/
+docstring-parser 0.18.0
+  MIT  https://pypi.org/project/docstring-parser/0.18.0/
+executing 2.3.0
+  MIT  https://pypi.org/project/executing/2.3.0/
+fastapi 0.141.1
+  MIT  https://pypi.org/project/fastapi/0.141.1/
+h11 0.16.0
+  MIT  https://pypi.org/project/h11/0.16.0/
+httpcore 1.0.9
+  BSD-3-Clause  https://pypi.org/project/httpcore/1.0.9/
+httpcore2 2.18.0
+  BSD-3-Clause  https://pypi.org/project/httpcore2/2.18.0/
+httpx 0.29.0
+  BSD-3-Clause  https://pypi.org/project/httpx/0.29.0/
+httpx2 2.18.0
+  BSD-3-Clause  https://pypi.org/project/httpx2/2.18.0/
+idna 3.21
+  BSD-3-Clause  https://pypi.org/project/idna/3.21/
+ipython 9.19.1
+  BSD-3-Clause  https://pypi.org/project/ipython/9.19.1/
+ipython-pygments-lexers 1.2.0
+  BSD-3-Clause  https://pypi.org/project/ipython-pygments-lexers/1.2.0/
+ipywidgets 8.1.9
+  BSD 3-Clause License  https://pypi.org/project/ipywidgets/8.1.9/
+jedi 0.20.1
+  MIT  https://pypi.org/project/jedi/0.20.1/
+jiter 0.19.0
+  MIT  https://pypi.org/project/jiter/0.19.0/
+jmespath 1.1.0
+  MIT  https://pypi.org/project/jmespath/1.1.0/
+jsonschema 4.26.0
+  MIT  https://pypi.org/project/jsonschema/4.26.0/
+jsonschema-specifications 2025.9.1
+  MIT  https://pypi.org/project/jsonschema-specifications/2025.9.1/
+jupyterlab-widgets 3.0.17
+  BSD License  https://pypi.org/project/jupyterlab-widgets/3.0.17/
+matplotlib-inline 0.2.2
+  BSD-3-Clause  https://pypi.org/project/matplotlib-inline/0.2.2/
+mcp 2.3.0
+  MIT  https://pypi.org/project/mcp/2.3.0/
+mcp-types 2.3.0
+  MIT  https://pypi.org/project/mcp-types/2.3.0/
+openai 2.54.0
+  Apache-2.0  https://pypi.org/project/openai/2.54.0/
+opentelemetry-api 1.46.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-api/1.46.1/
+opentelemetry-instrumentation 0.67b1
+  Apache-2.0  https://pypi.org/project/opentelemetry-instrumentation/0.67b1/
+opentelemetry-instrumentation-threading 0.67b1
+  Apache-2.0  https://pypi.org/project/opentelemetry-instrumentation-threading/0.67b1/
+opentelemetry-sdk 1.46.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-sdk/1.46.1/
+opentelemetry-semantic-conventions 0.67b1
+  Apache-2.0  https://pypi.org/project/opentelemetry-semantic-conventions/0.67b1/
+packaging 26.4
+  Apache-2.0 OR BSD-2-Clause  https://pypi.org/project/packaging/26.4/
+parso 0.8.7
+  MIT  https://pypi.org/project/parso/0.8.7/
+pdfminer-six 20260107
+  MIT  https://pypi.org/project/pdfminer-six/20260107/
+pdfplumber 0.11.10
+  MIT License  https://pypi.org/project/pdfplumber/0.11.10/
+pexpect 4.9.0
+  ISC license  https://pypi.org/project/pexpect/4.9.0/
+pillow 12.3.0
+  MIT-CMU  https://pypi.org/project/pillow/12.3.0/
+prompt-toolkit 3.0.53
+  BSD License  https://pypi.org/project/prompt-toolkit/3.0.53/
+psutil 7.2.2
+  BSD-3-Clause  https://pypi.org/project/psutil/7.2.2/
+ptyprocess 0.7.0
+  ISC License (ISCL)  https://pypi.org/project/ptyprocess/0.7.0/
+pure-eval 0.2.4
+  MIT  https://pypi.org/project/pure-eval/0.2.4/
+pycparser 3.12
+  BSD-3-Clause  https://pypi.org/project/pycparser/3.12/
+pydantic 2.14.4
+  MIT  https://pypi.org/project/pydantic/2.14.4/
+pydantic-core 2.50.5
+  MIT  https://pypi.org/project/pydantic-core/2.50.5/
+pygments 2.21.0
+  BSD-2-Clause  https://pypi.org/project/pygments/2.21.0/
+pyjwt 2.15.1
+  MIT  https://pypi.org/project/pyjwt/2.15.1/
+pypdfium2 5.13.0
+  BSD-3-Clause, Apache-2.0, dependency licenses  https://pypi.org/project/pypdfium2/5.13.0/
+pytesseract 0.3.13
+  Apache License 2.0  https://pypi.org/project/pytesseract/0.3.13/
+python-dateutil 2.9.0.post0
+  Dual License  https://pypi.org/project/python-dateutil/2.9.0.post0/
+python-multipart 0.0.34
+  Apache-2.0  https://pypi.org/project/python-multipart/0.0.34/
+pyyaml 6.0.4
+  MIT  https://pypi.org/project/pyyaml/6.0.4/
+referencing 0.37.0
+  MIT  https://pypi.org/project/referencing/0.37.0/
+rpds-py 2026.9.1
+  MIT  https://pypi.org/project/rpds-py/2026.9.1/
+s3transfer 0.19.3
+  Apache License 2.0  https://pypi.org/project/s3transfer/0.19.3/
+six 1.17.0
+  MIT  https://pypi.org/project/six/1.17.0/
+sniffio 1.3.1
+  MIT OR Apache-2.0  https://pypi.org/project/sniffio/1.3.1/
+sse-starlette 3.7.1
+  BSD-3-Clause  https://pypi.org/project/sse-starlette/3.7.1/
+stack-data 0.6.3
+  MIT  https://pypi.org/project/stack-data/0.6.3/
+starlette 1.10.0
+  BSD-3-Clause  https://pypi.org/project/starlette/1.10.0/
+strands-agents 1.69.0
+  Apache-2.0  https://pypi.org/project/strands-agents/1.69.0/
+tqdm 4.70.1
+  MPL-2.0 AND MIT  https://pypi.org/project/tqdm/4.70.1/
+traitlets 5.16.1
+  BSD 3-Clause License  https://pypi.org/project/traitlets/5.16.1/
+truststore 0.10.5
+  MIT  https://pypi.org/project/truststore/0.10.5/
+typing-extensions 4.16.0
+  PSF-2.0  https://pypi.org/project/typing-extensions/4.16.0/
+typing-inspection 0.4.5
+  MIT  https://pypi.org/project/typing-inspection/0.4.5/
+urllib3 2.8.0
+  MIT  https://pypi.org/project/urllib3/2.8.0/
+uvicorn 0.52.4
+  BSD-3-Clause  https://pypi.org/project/uvicorn/0.52.4/
+watchdog 6.0.0
+  Apache-2.0  https://pypi.org/project/watchdog/6.0.0/
+wcwidth 0.9.6
+  MIT License  https://pypi.org/project/wcwidth/0.9.6/
+widgetsnbextension 4.0.16
+  BSD 3-Clause License  https://pypi.org/project/widgetsnbextension/4.0.16/
+wrapt 2.5.2
+  BSD-2-Clause  https://pypi.org/project/wrapt/2.5.2/
+
+APPLICATION INSTANCE (OCR engine and libraries from conda-forge)
+micromamba 2.4.0
+  BSD-3-Clause  https://github.com/mamba-org/micromamba-releases
+_openmp_mutex 4.5
+  BSD-3-Clause  https://anaconda.org/conda-forge/_openmp_mutex
+bzip2 1.0.8
+  bzip2-1.0.6  https://anaconda.org/conda-forge/bzip2
+ca-certificates 2026.10.23
+  ISC  https://anaconda.org/conda-forge/ca-certificates
+giflib 5.2.2
+  MIT  https://anaconda.org/conda-forge/giflib
+icu 78.3
+  MIT  https://anaconda.org/conda-forge/icu
+leptonica 1.86.0
+  BSD-2-Clause  https://anaconda.org/conda-forge/leptonica
+lerc 4.2.0
+  Apache-2.0  https://anaconda.org/conda-forge/lerc
+libarchive 3.8.9
+  BSD-2-Clause  https://anaconda.org/conda-forge/libarchive
+libdeflate 1.25
+  MIT  https://anaconda.org/conda-forge/libdeflate
+libgcc 16.2.0
+  GPL-3.0-only WITH GCC-exception-3.1  https://anaconda.org/conda-forge/libgcc
+libgomp 16.2.0
+  GPL-3.0-only WITH GCC-exception-3.1  https://anaconda.org/conda-forge/libgomp
+libiconv 1.18
+  LGPL-2.1-only  https://anaconda.org/conda-forge/libiconv
+libjpeg-turbo 3.2.1
+  IJG AND BSD-3-Clause AND Zlib  https://anaconda.org/conda-forge/libjpeg-turbo
+liblzma 5.8.3
+  0BSD  https://anaconda.org/conda-forge/liblzma
+libpng 1.6.59
+  zlib-acknowledgement  https://anaconda.org/conda-forge/libpng
+libstdcxx 16.2.0
+  GPL-3.0-only WITH GCC-exception-3.1  https://anaconda.org/conda-forge/libstdcxx
+libtiff 4.7.2
+  HPND  https://anaconda.org/conda-forge/libtiff
+libwebp-base 1.6.0
+  BSD-3-Clause  https://anaconda.org/conda-forge/libwebp-base
+libxml2 2.15.4
+  MIT  https://anaconda.org/conda-forge/libxml2
+libxml2-16 2.15.4
+  MIT  https://anaconda.org/conda-forge/libxml2-16
+libzlib 1.3.2
+  Zlib  https://anaconda.org/conda-forge/libzlib
+lz4-c 1.10.0
+  BSD-2-Clause  https://anaconda.org/conda-forge/lz4-c
+lzo 2.10
+  GPL-2.0-or-later  https://anaconda.org/conda-forge/lzo
+openjpeg 2.5.4
+  BSD-2-Clause  https://anaconda.org/conda-forge/openjpeg
+openssl 3.6.5
+  Apache-2.0  https://anaconda.org/conda-forge/openssl
+tesseract 5.5.1
+  Apache-2.0  https://anaconda.org/conda-forge/tesseract
+zstd 1.5.7
+  BSD-3-Clause  https://anaconda.org/conda-forge/zstd
+
+SAGEMAKER AI JUPYTERLAB (Python packages not listed above)
+Python 3.12 and Tesseract 5.5.1 come from conda-forge, with the libraries that conda-forge resolves at install time.
+python 3.12
+  PSF-2.0  https://anaconda.org/conda-forge/python
+tesseract 5.5.1
+  Apache-2.0  https://anaconda.org/conda-forge/tesseract
+bandit 1.9.4
+  Apache-2.0  https://pypi.org/project/bandit/1.9.4/
+black 25.1.0
+  MIT  https://pypi.org/project/black/25.1.0/
+debugpy 1.8.22
+  MIT  https://pypi.org/project/debugpy/1.8.22/
+fastjsonschema 2.22.3
+  BSD-3-Clause  https://pypi.org/project/fastjsonschema/2.22.3/
+googleapis-common-protos 1.76.0
+  Apache-2.0  https://pypi.org/project/googleapis-common-protos/1.76.0/
+iniconfig 2.3.1
+  MIT  https://pypi.org/project/iniconfig/2.3.1/
+ipykernel 7.4.0
+  BSD-3-Clause  https://pypi.org/project/ipykernel/7.4.0/
+ipylab 1.1.0
+  BSD License  https://pypi.org/project/ipylab/1.1.0/
+jupyter-client 8.10.0
+  BSD 3-Clause License  https://pypi.org/project/jupyter-client/8.10.0/
+jupyter-core 5.9.1
+  BSD-3-Clause  https://pypi.org/project/jupyter-core/5.9.1/
+markdown-it-py 4.3.0
+  MIT License  https://pypi.org/project/markdown-it-py/4.3.0/
+mdurl 0.1.2
+  MIT License  https://pypi.org/project/mdurl/0.1.2/
+mypy-extensions 1.2.0
+  MIT  https://pypi.org/project/mypy-extensions/1.2.0/
+nbclient 0.11.0
+  BSD 3-Clause License  https://pypi.org/project/nbclient/0.11.0/
+nbformat 5.11.1
+  BSD 3-Clause License  https://pypi.org/project/nbformat/5.11.1/
+nest-asyncio2 1.7.4
+  BSD  https://pypi.org/project/nest-asyncio2/1.7.4/
+opentelemetry-exporter-http-transport 0.67b1
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-http-transport/0.67b1/
+opentelemetry-exporter-otlp-common 0.67b1
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-common/0.67b1/
+opentelemetry-exporter-otlp-proto-common 1.46.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-proto-common/1.46.1/
+opentelemetry-exporter-otlp-proto-http 1.46.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-exporter-otlp-proto-http/1.46.1/
+opentelemetry-proto 1.46.1
+  Apache-2.0  https://pypi.org/project/opentelemetry-proto/1.46.1/
+pathspec 1.1.1
+  Mozilla Public License 2.0 (MPL 2.0)  https://pypi.org/project/pathspec/1.1.1/
+platformdirs 4.14.9
+  MIT  https://pypi.org/project/platformdirs/4.14.9/
+pluggy 1.7.0
+  MIT  https://pypi.org/project/pluggy/1.7.0/
+protobuf 7.36.2
+  3-Clause BSD License  https://pypi.org/project/protobuf/7.36.2/
+pytest 9.2.0
+  MIT  https://pypi.org/project/pytest/9.2.0/
+pyzmq 27.3.0
+  BSD-3-Clause  https://pypi.org/project/pyzmq/27.3.0/
+reportlab 4.5.1
+  BSD License  https://pypi.org/project/reportlab/4.5.1/
+requests 2.34.2
+  Apache-2.0  https://pypi.org/project/requests/2.34.2/
+rich 15.0.0
+  MIT  https://pypi.org/project/rich/15.0.0/
+setuptools 84.2.1
+  MIT  https://pypi.org/project/setuptools/84.2.1/
+stevedore 5.10.0
+  Apache-2.0  https://pypi.org/project/stevedore/5.10.0/
+strands-agents-evals 1.13.2
+  Apache-2.0  https://pypi.org/project/strands-agents-evals/1.13.2/
+tenacity 9.2.1
+  Apache-2.0  https://pypi.org/project/tenacity/9.2.1/
+tornado 6.6.2
+  Apache-2.0  https://pypi.org/project/tornado/6.6.2/

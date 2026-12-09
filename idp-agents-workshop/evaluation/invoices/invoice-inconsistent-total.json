@@ -1,0 +1,40 @@
+{
+  "fixture": "evaluation-inconsistent-total",
+  "source_file": "invoice-inconsistent-total.pdf",
+  "document_sha256": "202c58f15d10cb546e7c2bd444d7392f08c8529de070a1b60517c1e3765ce7c2",
+  "purpose": "The printed total differs from the sum of correct printed line amounts.",
+  "pages": 2,
+  "values": {
+    "supplier": "LAKESHORE TECHNICAL SUPPLY",
+    "supplier_address": "275 Harbor View Road, Long Beach, CA 90802",
+    "supplier_email": "billing@lakeshore-supply.example",
+    "invoice_number": "002961",
+    "purchase_order": "002619",
+    "currency": "USD",
+    "issued_date": "19 Oct 2026",
+    "due_date": "18 Nov 2026",
+    "line_items": [
+      {
+        "item": "ITEM-A",
+        "page": 1,
+        "quantity": "3",
+        "unit_price": "42.00",
+        "printed_line_amount": "126.00"
+      },
+      {
+        "item": "ITEM-B",
+        "page": 2,
+        "quantity": "5",
+        "unit_price": "12.80",
+        "printed_line_amount": "64.00"
+      }
+    ],
+    "printed_invoice_total": "196.00"
+  },
+  "expected": {
+    "stage": "extraction",
+    "route": "review",
+    "reason": "LINE_AMOUNT sum and printed tax do not match printed total"
+  },
+  "notes": "Fictional invoice. Both pages are image-only. Values are the printed values drawn by build_evaluation_invoices.py; the agent never receives this file."
+}

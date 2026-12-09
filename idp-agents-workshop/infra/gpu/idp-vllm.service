@@ -1,0 +1,36 @@
+[Unit]
+Description=Qwen3.5-9B served by vLLM on the loopback interface
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=600
+StartLimitBurst=3
+[Service]
+Type=exec
+User=idp-model
+Group=idp-model
+Environment=HOME=/var/cache/idp-model
+Environment=XDG_CACHE_HOME=/var/cache/idp-model
+Environment=PATH=/opt/idp/venv/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+Environment=CUDA_HOME=/usr/local/cuda
+Environment=MAX_JOBS=4
+Environment=HF_HUB_OFFLINE=1
+Environment=TRANSFORMERS_OFFLINE=1
+Environment=HF_HUB_DISABLE_TELEMETRY=1
+Environment=VLLM_NO_USAGE_STATS=1
+Environment=DO_NOT_TRACK=1
+Environment=OMP_NUM_THREADS=8
+Environment=CUDA_VISIBLE_DEVICES=0
+ExecStart=/opt/idp/venv/bin/vllm serve /opt/idp/models/qwen35-9b --served-model-name Qwen/Qwen3.5-9B --host 127.0.0.1 --port 8000 --dtype bfloat16 --tensor-parallel-size 1 --max-model-len 10240 --language-model-only --enable-auto-tool-choice --tool-call-parser qwen3_coder --reasoning-parser qwen3 --default-chat-template-kwargs '{"enable_thinking": false}' --generation-config vllm --max-num-seqs 8 --max-num-batched-tokens 2048 --gpu-memory-utilization 0.9 --disable-uvicorn-access-log --no-enable-log-requests
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=30
+KillMode=mixed
+LimitNOFILE=65536
+LimitMEMLOCK=infinity
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/cache/idp-model
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,39 @@
+{
+  "fixture": "evaluation-second-scan",
+  "source_file": "invoice-second-scan.pdf",
+  "document_sha256": "5db3ffc88e80845c8cc932ec62897bf9d5e64e46c67f3d22aefb864a471158fd",
+  "purpose": "A legible scanned invoice from a second supplier whose values all export.",
+  "pages": 2,
+  "values": {
+    "supplier": "CEDAR RIDGE FACILITY PRODUCTS",
+    "supplier_address": "1180 Orchard Avenue, Riverside, CA 92501",
+    "supplier_email": "invoices@cedarridge-products.example",
+    "invoice_number": "003148",
+    "purchase_order": "003152",
+    "currency": "USD",
+    "issued_date": "26 Oct 2026",
+    "due_date": "25 Nov 2026",
+    "line_items": [
+      {
+        "item": "ITEM-A",
+        "page": 1,
+        "quantity": "6",
+        "unit_price": "18.50",
+        "printed_line_amount": "111.00"
+      },
+      {
+        "item": "ITEM-B",
+        "page": 2,
+        "quantity": "3",
+        "unit_price": "29.00",
+        "printed_line_amount": "87.00"
+      }
+    ],
+    "printed_invoice_total": "198.00"
+  },
+  "expected": {
+    "stage": "export",
+    "route": "export"
+  },
+  "notes": "Fictional invoice. Both pages are image-only. Values are the printed values drawn by build_evaluation_invoices.py; the agent never receives this file."
+}

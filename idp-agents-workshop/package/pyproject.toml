@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idp-agents-workshop"
+version = "1.0.0"
+description = "Intelligent document processing agents with Strands on a self-managed vLLM endpoint"
+requires-python = ">=3.12"
+# The invoice application installs these on the application instance.
+dependencies = [
+  "boto3>=1.34,<2",
+  "fastapi==0.141.1",
+  "httpx>=0.27,<1",
+  "ipywidgets>=8,<9",
+  "openai>=1.50,<3",
+  "pdfplumber==0.11.10",
+  "Pillow>=10,<13",
+  "pydantic>=2.6,<3",
+  "pypdfium2==5.13.0",
+  "pytesseract>=0.3.10,<1",
+  "strands-agents[openai]==1.69.0",
+  "uvicorn==0.52.4",
+]
+
+[project.optional-dependencies]
+# JupyterLab adds the evaluation, trace export, notebook and quality tools.
+studio = [
+  "strands-agents-evals[otel]==1.13.2",
+  "ipykernel>=6,<8",
+  "ipylab==1.1.0",
+  "nbclient>=0.10,<1",
+  "nbformat>=5,<6",
+  "pytest>=8,<10",
+  "reportlab>=4,<5",
+  "black==25.1.0",
+  "bandit>=1.8,<2",
+  # The labs install this package in editable mode without build isolation.
+  "setuptools>=69",
+]
+
+[tool.setuptools.packages.find]
+where = ["support"]
+
+[tool.setuptools.package-data]
+idp_agents = ["skills/pdf/SKILL.md"]
+
+[tool.bandit]
+exclude_dirs = [".venv", "outputs", "build", "dist"]

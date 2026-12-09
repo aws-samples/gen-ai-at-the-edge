@@ -1,0 +1,44 @@
+{
+  "fixture": "evaluation-missing-invoice-number",
+  "source_file": "invoice-missing-number.pdf",
+  "document_sha256": "47ca4ce73ec26c6652c29b63a1bacdbf18cd38c130ed6d739f91e437e61bc1d7",
+  "purpose": "A required field is absent: no invoice number is printed on either page.",
+  "pages": 2,
+  "values": {
+    "supplier": "LAKESHORE TECHNICAL SUPPLY",
+    "supplier_address": "275 Harbor View Road, Long Beach, CA 90802",
+    "supplier_email": "billing@lakeshore-supply.example",
+    "invoice_number": null,
+    "purchase_order": "002317",
+    "currency": "USD",
+    "issued_date": "12 Oct 2026",
+    "due_date": "11 Nov 2026",
+    "line_items": [
+      {
+        "item": "ITEM-A",
+        "page": 1,
+        "quantity": "4",
+        "unit_price": "25.00",
+        "printed_line_amount": "100.00"
+      },
+      {
+        "item": "ITEM-B",
+        "page": 2,
+        "quantity": "2",
+        "unit_price": "37.50",
+        "printed_line_amount": "75.00"
+      }
+    ],
+    "printed_invoice_total": "175.00"
+  },
+  "expected": {
+    "stage": "planning",
+    "route": "review",
+    "finding_codes": [
+      "READING_EVIDENCE_UNVERIFIED",
+      "INVOICE_LABEL_UNVERIFIED"
+    ],
+    "reason": "No readable printed invoice_number candidate observed with the selected readers"
+  },
+  "notes": "Fictional invoice. Both pages are image-only. Values are the printed values drawn by build_evaluation_invoices.py; the agent never receives this file."
+}

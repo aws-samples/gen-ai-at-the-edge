@@ -243,6 +243,10 @@ clear
 1. Disable the Deletion protection of the RDS database and EC2 instances
 2. On the CloudFormation console, [delete the Stack](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html) created in the step `1. Creating the infrastructure in AWS Local Zones`
 
+## Intelligent document processing agents workshop
+
+The folder [`idp-agents-workshop`](idp-agents-workshop/) holds the source of the AWS Workshop Studio workshop **Build and Deploy Intelligent Document Processing Agents to the AWS Hybrid Edge**, in which participants build Strands agents that process fictional invoices with a model served by vLLM in an AWS Local Zone. The folder is independent of the applications above and has its own instructions.
+
 ## License
 
 This library is licensed under the MIT-0 License. See the LICENSE file.

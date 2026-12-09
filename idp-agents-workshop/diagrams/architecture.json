@@ -1,0 +1,175 @@
+{
+  "title": "Workshop architecture with security controls: development in the parent Region, inference and the invoice application in the Los Angeles Local Zone",
+  "direction": "LR",
+  "groups": [
+    {
+      "id": "cloud",
+      "type": "aws-cloud"
+    },
+    {
+      "id": "region",
+      "type": "region",
+      "parent": "cloud",
+      "label": "Region US West (Oregon) us-west-2"
+    },
+    {
+      "id": "vpc",
+      "type": "vpc",
+      "parent": "region"
+    },
+    {
+      "id": "dev",
+      "type": "private-subnet",
+      "parent": "vpc",
+      "label": "Private subnets (2 AZs)"
+    },
+    {
+      "id": "pub",
+      "type": "public-subnet",
+      "parent": "vpc",
+      "label": "Public subnet"
+    },
+    {
+      "id": "lz",
+      "type": "service",
+      "icon": "Arch_AWS-Local-Zones_32",
+      "parent": "vpc",
+      "label": "AWS Local Zone (Los Angeles)"
+    },
+    {
+      "id": "inf",
+      "type": "private-subnet",
+      "parent": "lz",
+      "label": "Private inference subnet"
+    },
+    {
+      "id": "app",
+      "type": "public-subnet",
+      "parent": "lz",
+      "label": "Public application subnet"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "user",
+      "icon": "Res_User_48_Light",
+      "label": "Participant\n(browser)"
+    },
+    {
+      "id": "cf",
+      "icon": "Arch_Amazon-CloudFront_48",
+      "label": "Amazon CloudFront\nBasic Auth function",
+      "group": "cloud"
+    },
+    {
+      "id": "sm",
+      "icon": "Arch_Amazon-SageMaker-AI_48",
+      "label": "Amazon SageMaker AI\nJupyterLab",
+      "group": "dev"
+    },
+    {
+      "id": "vpce",
+      "icon": "Res_Amazon-VPC_Endpoints_48",
+      "label": "VPC interface\nendpoints",
+      "group": "dev"
+    },
+    {
+      "id": "nat",
+      "icon": "Res_Amazon-VPC_NAT-Gateway_48",
+      "label": "NAT gateway",
+      "group": "pub"
+    },
+    {
+      "id": "gpu",
+      "icon": "Res_Amazon-EC2_Instance_48",
+      "label": "GPU instance\nvLLM and guard",
+      "group": "inf"
+    },
+    {
+      "id": "ec2app",
+      "icon": "Res_Amazon-EC2_Instance_48",
+      "label": "Invoice application\ninstance",
+      "group": "app"
+    },
+    {
+      "id": "s3",
+      "icon": "Res_Amazon-Simple-Storage-Service_Bucket_48",
+      "label": "Amazon S3\nrelease bucket",
+      "group": "region"
+    },
+    {
+      "id": "ssm",
+      "icon": "Arch_AWS-Systems-Manager_48",
+      "label": "AWS Systems Manager\nSession Manager, Run Command",
+      "group": "region"
+    },
+    {
+      "id": "sec",
+      "icon": "Arch_AWS-Secrets-Manager_48",
+      "label": "AWS Secrets Manager\nAPI key, Basic Auth",
+      "group": "region"
+    },
+    {
+      "id": "cw",
+      "icon": "Arch_Amazon-CloudWatch_48",
+      "label": "Amazon CloudWatch\nlogs, metrics, traces",
+      "group": "region"
+    },
+    {
+      "id": "vpn",
+      "icon": "Arch_AWS-Site-to-Site-VPN_48",
+      "label": "Optional connection to a\ncompany site (VPN or DX)",
+      "group": "vpc"
+    }
+  ],
+  "edges": [
+    {
+      "from": "user",
+      "to": "sm",
+      "label": "IAM",
+      "step": 1
+    },
+    {
+      "from": "sm",
+      "to": "gpu",
+      "step": 2
+    },
+    {
+      "from": "user",
+      "to": "cf",
+      "label": "Basic Auth",
+      "step": 3
+    },
+    {
+      "from": "cf",
+      "to": "ec2app",
+      "step": 4
+    },
+    {
+      "from": "ec2app",
+      "to": "gpu",
+      "peer": true,
+      "step": 5
+    },
+    {
+      "from": "gpu",
+      "to": "nat",
+      "step": 6
+    },
+    {
+      "from": "ssm",
+      "to": "gpu",
+      "step": 7
+    },
+    {
+      "from": "sm",
+      "to": "s3",
+      "peer": true
+    },
+    {
+      "from": "sm",
+      "to": "vpce",
+      "peer": true
+    }
+  ]
+}
