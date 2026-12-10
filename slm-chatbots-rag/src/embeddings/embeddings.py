@@ -77,10 +77,10 @@ def get_embeddings():
             }
         )
 
-    except Exception as e:
-        # Changed to warning level since we're handling the exception by returning an error response
-        logger.warning(f"Error processing request: {e}")
-        return jsonify({"error": str(e)}), 500
+    except Exception:
+        # Log the details on the server and return a generic message to the client
+        logger.exception("Error processing request")
+        return jsonify({"error": "The embeddings request failed"}), 500
 
 
 if __name__ == "__main__":
