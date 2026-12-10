@@ -283,12 +283,13 @@ def upload_file():
         print("Upload completed successfully")
         return jsonify({"success": True, "message": "File uploaded successfully"})
 
-    except Exception as e:
-        print(f"Error: {str(e)}")
+    except Exception:
+        # Log the details on the server and return a generic message to the client
+        logger.exception("Error uploading the file")
         # Clean up in case of error
         if os.path.exists(temp_file_path):
             os.remove(temp_file_path)
-        return jsonify({"success": False, "message": f"An error occurred: {str(e)}"})
+        return jsonify({"success": False, "message": "The file upload failed"})
 
 
 if __name__ == "__main__":
