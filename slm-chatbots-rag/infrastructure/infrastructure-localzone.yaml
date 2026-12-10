@@ -265,7 +265,7 @@ Resources:
       Properties:
         DBName: !Ref DBName
         Engine: postgres
-        EngineVersion: 16.3
+        EngineVersion: '16.13'
         DBInstanceClass: !Ref DBInstanceClass
         AllocatedStorage: 20
         StorageType: gp2

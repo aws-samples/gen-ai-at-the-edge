@@ -1,0 +1,2 @@
+# Reviewed advisories that pip-audit skips for this folder, one "ID reason" per line.
+PYSEC-2026-2275 requests 2.32.5 is the last release for the Python 3.9 of Amazon Linux 2023. The advisory affects only direct calls to requests.utils.extract_zipped_paths(), which this sample never makes.

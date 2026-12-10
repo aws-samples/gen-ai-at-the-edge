@@ -91,26 +91,22 @@ class VectorDatabase:
             cur.execute("CREATE EXTENSION IF NOT EXISTS vector;")
 
             # Create the table
-            cur.execute(
-                """
+            cur.execute("""
                 CREATE TABLE IF NOT EXISTS text_embeddings (
                     id SERIAL PRIMARY KEY,
                     text TEXT NOT NULL,
                     embedding vector(384),
                     created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
                 );
-            """
-            )
+            """)
 
             # Create an index for better vector similarity search performance
-            cur.execute(
-                """
+            cur.execute("""
                 CREATE INDEX IF NOT EXISTS text_embeddings_embedding_idx
                 ON text_embeddings
                 USING ivfflat (embedding vector_cosine_ops)
                 WITH (lists = 100);
-            """
-            )
+            """)
 
             conn.commit()
             print("Table and index created successfully!")

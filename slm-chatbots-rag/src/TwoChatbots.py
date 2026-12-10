@@ -19,7 +19,6 @@ import logging
 import os
 from flask_wtf.csrf import CSRFProtect
 
-
 # Initialize Flask application
 app = Flask(__name__)
 csrf = CSRFProtect(app)
