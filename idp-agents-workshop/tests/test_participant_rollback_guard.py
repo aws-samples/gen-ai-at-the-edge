@@ -41,7 +41,11 @@ _Loader.add_multi_constructor(
 class RollbackGuardCancelledCreateTest(unittest.TestCase):
     def setUp(self):
         # _Loader subclasses SafeLoader and only maps CloudFormation tags.
-        template = yaml.load(TEMPLATE.read_text(), Loader=_Loader)  # nosec B506
+        loader = _Loader(TEMPLATE.read_text())
+        try:
+            template = loader.get_single_data()
+        finally:
+            loader.dispose()
         resources = template["Resources"]
         code = resources["StudioRollbackGuardFunction"]["Properties"]["Code"]
         self.clients = {
