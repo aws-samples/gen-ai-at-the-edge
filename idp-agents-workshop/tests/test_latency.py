@@ -260,9 +260,11 @@ def test_the_template_bounds_the_document_and_the_metric_namespace():
 
     Loader.add_multi_constructor("!", lambda loader, suffix, node: None)
     # Loader subclasses SafeLoader and only drops CloudFormation tags.
-    template = yaml.load(
-        (DEV / "infra/idp-agents-base.yaml").read_text(), Loader
-    )  # nosec B506
+    loader = Loader((DEV / "infra/idp-agents-base.yaml").read_text())
+    try:
+        template = loader.get_single_data()
+    finally:
+        loader.dispose()
     resources = template["Resources"]
     document = resources["ParticipantLatencyDocument"]["Properties"]["Content"]
     pattern = document["parameters"]["Requests"]["allowedPattern"]

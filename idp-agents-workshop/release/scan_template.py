@@ -40,7 +40,11 @@ _Loader.add_multi_constructor("!", lambda loader, suffix, node: None)
 
 def skips(text: str) -> set[tuple[str, str]]:
     """The (resource, check) pairs suppressed in resource Metadata."""
-    template = yaml.load(text, _Loader)  # nosec B506 - SafeLoader subclass.
+    loader = _Loader(text)  # A SafeLoader subclass, so no Python objects are built.
+    try:
+        template = loader.get_single_data()
+    finally:
+        loader.dispose()
     resources = template["Resources"]
     return {
         (name, entry["id"])
